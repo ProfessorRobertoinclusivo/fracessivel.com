@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+	<title>Página 1</title>
+	<link rel="shortcut icon" href="images/icone.png">
+	<link rel="stylesheet" type="text/css" href="styles/fonts.css">
+	<link rel="stylesheet" type="text/css" href="styles/bootstrap.css">
+	<link rel="stylesheet" type="text/css" href="styles/main.css">	
+	<link rel="stylesheet" type="text/css" href="styles/texto.css">	
+	<meta name="HandheldFriendly" content="true" />
+	<meta name="MobileOptimized" content="320" />
+	<meta name="viewport" content="initial-scale=1.0, maximum-scale=1.0, width=device-width, user-scalable=no" />	
+</head>
+<body>
+    <span id="app">
+	<!-- ** -->	
+    <nav class="navbar navbar-expand-lg">
+		<div class="container">               
+			<div class="d-flex">                  
+				<button class="outline-btn-hover" onclick="linkPrincipal()">Principal</button>
+				<button class="outline-btn-hover" onclick="linkSaibaMais()">Saiba Mais</button>
+			</div>
+		</div>
+	</nav>
+
+    <section class="content">
+        <div class="aula-menu d-flex">
+            <div class="aula-header">
+                <!-- Título do Projeto -->                  
+				<h4 tabindex="0" class="">Fracessível</h4>   
+            </div>
+
+            <div class="items d-flex">
+				<!-- 
+				<div tabindex="0" class="item" data-click="#anterior">
+                    <img src="images/icon-previous.png">
+				</div>
+				<div tabindex="0" class="item" data-click="#anterior">
+                    <img src="images/icon-next.png">
+                </div>
+				-->
+				<!-- VLibras -->                    
+                <div tabindex="0" class="item" id="vlibras-status">
+                    <img src="images/icon-lib.png">
+                </div>
+                <!-- Janela de Acessibilidade -->       
+                <div tabindex="0" class="item" id="acessibilidade">
+                    <img src="images/icon-acess.png">
+                </div>                   
+            </div>
+        </div>
+
+        <div class="aula-body">						
+			<p class="esp10"><b>Aula 01: Introdução </b> </p>	
+			<hr>
+			<!-- <button class="btnImprimir" onclick="exibiraudio()">Exibir botões de áudio</button> -->
+				
+			<!-- ************************************************** -->		
+
+			<h1>1.1 Introdução</h1>	
+				
+			<!-- 01 -->
+			<div class="esp10" id="1" hidden>
+				<button class="btnImprimir" onclick="audio(audio1)">Ouvir</button>			
+				<button class="btnImprimir" onclick="voltar(audio1)">Voltar</button>		
+			</div>
+
+			<p class="esp10"> A imagem mostra um retângulo. Como não há divisões no retângulo, dizemos que esta figura representa <b>um inteiro</b>.</p>
+						
+			<img class="imagem"  src="figuras/01.png" alt="">
+				
+			<!-- 02 -->
+				
+			<hr>
+				
+			<div class="esp10" id="2" hidden>					
+				<button class="btnImprimir" onclick="audio(audio2)">Ouvir</button>
+				<button class="btnImprimir" onclick="voltar(audio2)">Voltar</button>		
+			</div>
+												
+			<p class="esp10"> Agora vamos dividir este retângulo em três partes iguais.</p>
+				
+			<img class="imagem"  src="figuras/02.png" alt="">			
+				
+			<!-- 03 -->
+			
+			<hr>
+				
+			<div class="esp10" id="3" hidden>
+				<button class="btnImprimir" onclick="audio(audio3)">Ouvir</button>
+				<button class="btnImprimir" onclick="voltar(audio3)">Voltar</button>		
+			</div>				
+				
+			<p class="esp10"> Vamos selecionar 1 parte, do total de três partes do retângulo.</p>
+				
+			<img class="imagem"  src="figuras/03.png" alt="">	
+				
+			<!-- 04 -->
+			
+			<hr>
+				
+			<div class="esp10" id="4" hidden>
+				<button class="btnImprimir" onclick="audio(audio4)">Ouvir</button>
+				<button class="btnImprimir" onclick="voltar(audio4)">Voltar</button>		
+			</div>
+				
+			<p class="esp10">Esta parte selecionada é uma <b>fração</b> do total de partes, e pode ser escrita como <b>um sobre três</b>.</p>
+				
+			<p class="esp10"> O número escrito na parte de cima é chamado de <b>numerador</b> e o número escrito na parte de baixo é chamado de <b>denominador.</b> </p>
+				
+			<img class="imagem"  src="figuras/04.png" alt="">				
+							
+			<!-- 05 -->
+			
+			<hr>
+				
+			<div class="esp10" id="5" hidden>
+				<button class="btnImprimir" onclick="audio(audio5)">Ouvir</button>
+				<button class="btnImprimir" onclick="voltar(audio5)">Voltar</button>		
+			</div>
+				
+			<p class="esp10">Neste exemplo temos um retângulo dividido em 5 partes iguais, com três partes selecionadas. </p>
+				
+			<p class="esp10"> O numerador é igual a 3, pois representa a quantidade de partes selecionadas, e o denominador é igual a 5, pois representa o total de partes.</p>
+			
+			<p class="esp10"> O denominador é igual a 5, pois é a quantidade de partes iguais que constituem o inteiro. </p>
+				
+			<img class="imagem"  src="figuras/05.png" alt="">				
+				
+			<!-- FIM DA AULA -->	
+				
+			<!-- ** -->	
+					
+			<nav class="nav-fim-aula">
+				<!-- 
+				<a tabindex="0" href='#'><span class='seta seta-anterior'></span></a> 	
+				<a tabindex="0" href='#'><span class='seta seta-top'></span></a>
+				<a tabindex="0" href='../texto02/index.html'><span class='seta seta-prox'></span></a>
+				-->
+			</nav>
+				
+			<!-- ATIVIDADES --> 
+                
+            <div tabindex="0" accesskey="4" class="topico">Atividades</div>
+				
+			<div class="paragrafo">
+                <ul class="list">	
+					<a tabindex="0" href="simulador/index.html" target="_blank"><li>Simulador</li></a>
+                    <a tabindex="0" href="lista01/index.html" target="_blank"><li>Atividade 01</li></a>
+					<a tabindex="0" href="lista02/index.html" target="_blank"><li>Atividade 02</li></a>
+					<a tabindex="0" href="lista03/index.html" target="_blank"><li>Atividade 03</li></a>
+					<a tabindex="0" href="lista04/index.html" target="_blank"><li>Atividade 04</li></a>
+				</ul>
+            </div>            
+				
+			<!-- ** -->		
+			
+			<hr>				
+			<p class="esp10 tamanho1"><b>Créditos</b></p> 			
+			<p class="esp10 tamanho1">Prof. José Roberto / CEED-SP (2021 - 2022)</p> 		
+			<p class="esp10 tamanho1">Prof. Geraldo Felipe / IFRN-CNAT (2021 - 2022)</p>
+			
+			<!-- ** -->			
+			
+		</div> 
+		<!-- ** -->	
+		<footer class="footer">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6">
+                            <h5>©www.napalmadamao.ifrn.edu.br<br>2020/2022</h5>
+                            <p>Democratizando o Conhecimento</p>
+							<p>Email: <span class="hightlight">jose.barboza@unesp.br</span></p>
+                            <p>Email: <span class="hightlight">geraldo.felipe@ifrn.edu.br</span></p>
+                    </div>
+                    <!-- -->
+					<div class="col-md-6">
+                            <p class="esp10"> Âmbito do Programa de Pós-Graduação Mestrado Profissional em Educação Inclusiva - PROFEI da Faculdade de Ciências e Tecnologia - Universidade Estadual Paulista - FCT/Unesp, inserido na linha de pesquisa e inovação Tecnologia e Tecnologia Assistiva. Pelo mestrando JOSÉ ROBERTO BARBOSA JÚNIOR. </p>
+                    </div>						
+                </div>
+            </div>
+        </footer>		
+	</section>
+    </span>
+	
+	<!-- Arquivos de áudio -->	
+	<audio id="s1">  
+	  <source src="som1.mp3" type="audio/mpeg">
+	</audio>
+	<audio id="s2">  
+	  <source src="som2.mp3" type="audio/mpeg">
+	</audio>
+	<audio id="s3">  
+	  <source src="som3.mp3" type="audio/mpeg">
+	</audio>
+	<audio id="s4">  
+	  <source src="som4.mp3" type="audio/mpeg">
+	</audio>
+	<audio id="s5">  
+	  <source src="som5.mp3" type="audio/mpeg">
+	</audio>
+	<audio id="s6">  
+	  <source src="som6.mp3" type="audio/mpeg">
+	</audio>
+	<audio id="s7">  
+	  <source src="som7.mp3" type="audio/mpeg">
+	</audio>
+	<audio id="s8">  
+	  <source src="som8.mp3" type="audio/mpeg">
+	</audio>
+	<audio id="s9">  
+	  <source src="som9.mp3" type="audio/mpeg">
+	</audio>
+	<audio id="s10">  
+	  <source src="som10.mp3" type="audio/mpeg">
+	</audio>
+	<audio id="s11">  
+	  <source src="som11.mp3" type="audio/mpeg">
+	</audio>
+	<audio id="s12">  
+	  <source src="som12.mp3" type="audio/mpeg">
+	</audio>
+	<script>
+		let audio1 = document.getElementById("s1");	
+		let audio2 = document.getElementById("s2");	
+		let audio3 = document.getElementById("s3");	
+		let audio4 = document.getElementById("s4");	
+		let audio5 = document.getElementById("s5");
+		let audio6 = document.getElementById("s6");	
+		let audio7 = document.getElementById("s7");	
+		let audio8 = document.getElementById("s8");	
+		let audio9 = document.getElementById("s9");	
+		let audio10 = document.getElementById("s10");
+		let audio11 = document.getElementById("s11");
+		let audio12 = document.getElementById("s12");		
+	</script>
+	<!-- Fim Arquivos de áudio -->	
+	
+
+    <!-- vlibras -->
+    <div id="vlibras" vw class="">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+    <!-- vlibras -->
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>
+        new window.VLibras.Widget('https://vlibras.gov.br/app');
+    </script>
+    <!-- ** -->
+    <script src="scripts/jquery.js"></script>
+    <script src="scripts/main.js"></script>
+    <script src="scripts/hotkey.js"></script>
+    <script src="scripts/aula.js"></script>	
+	<script src="scripts/links.js"></script>
+	<script src="auxiliar.js"></script>
+	
+</body>
+</html>
